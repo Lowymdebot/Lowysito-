@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Eclipse Final - Inicio</title>
+    <style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #0B0F1A;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    color: #F5F5F5;
+}
+
+header {
+    background-color: #111;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 40px;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    border-bottom: 2px solid #00BFFF;
+}
+
+header h1 {
+    color: #00BFFF;
+    font-size: 28px;
+}
+
+nav a {
+    color: #F5F5F5;
+    text-decoration: none;
+    margin-left: 20px;
+    font-size: 16px;
+    padding: 8px 15px;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    background-color: #00BFFF;
+    color: #0B0F1A;
+}
+
+.banner {
+    background-color: #111;
+    text-align: center;
+    padding: 80px 40px;
+    border-bottom: 2px solid #4B0082;
+}
+
+.banner h1 {
+    color: #00BFFF;
+    font-size: 50px;
+    margin-bottom: 15px;
+}
+
+.banner p {
+    font-size: 20px;
+    margin-bottom: 10px;
+}
+
+.banner span {
+    color: #7A7A7A;
+    font-size: 16px;
+}
+
+.seccion {
+    padding: 40px;
+    margin: 20px 40px;
+    background-color: #111;
+    border-radius: 15px;
+    border: 2px solid #4B0082;
+}
+
+.seccion h2 {
+    color: #00BFFF;
+    font-size: 26px;
+    margin-bottom: 20px;
+}
+
+.seccion p {
+    font-size: 16px;
+    line-height: 28px;
+}
+
+/* TITULO DE PAGINA */
+.titulo-pagina {
+    margin-left: 40px;
+    color: #00BFFF;
+    font-size: 26px;
+}
+
+/* PERSONAJE - TEXTO ARRIBA, IMAGEN ABAJO */
+.personaje {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin: 0 40px 30px 40px;
+    padding: 20px;
+    background-color: #111;
+    border-radius: 15px;
+    border: 2px solid #4B0082;
+    transition: 0.3s;
+    text-align: center;
+}
+
+.personaje:hover {
+    border: 2px solid #00BFFF;
+    transform: scale(1.02);
+}
+
+.personaje h3 {
+    color: #00BFFF;
+    font-size: 22px;
+    margin-bottom: 10px;
+}
+
+.personaje p {
+    font-size: 15px;
+    line-height: 24px;
+    margin-bottom: 15px;
+}
+
+.personaje img {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    border: 3px solid #00BFFF;
+}
+
+/* GALERIA */
+.galeria {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+    padding: 40px;
+}
+
+.galeria img {
+    width: 280px;
+    height: 200px;
+    border-radius: 10px;
+    border: 2px solid #4B0082;
+    transition: 0.3s;
+}
+
+.galeria img:hover {
+    border: 2px solid #00BFFF;
+    transform: scale(1.05);
+}
+
+/* TABLA */
+table {
+    border-collapse: collapse;
+    width: 100%;
+    margin-top: 20px;
+}
+
+th, td {
+    border: 2px solid #4B0082;
+    padding: 15px;
+    text-align: center;
+}
+
+th {
+    background-color: #4B0082;
+    font-size: 18px;
+}
+
+tr:hover {
+    background-color: #1a1a2e;
+}
+
+/* FORMULARIO */
+label {
+    display: block;
+    color: #00BFFF;
+    font-size: 15px;
+    margin-left: 40px;
+    margin-bottom: 6px;
+}
+
+input, textarea {
+    display: block;
+    background-color: #111;
+    color: #F5F5F5;
+    border: 2px solid #4B0082;
+    border-radius: 8px;
+    padding: 12px;
+    font-size: 15px;
+    width: 500px;
+    margin-left: 40px;
+    margin-bottom: 15px;
+    transition: 0.3s;
+}
+
+input:focus, textarea:focus {
+    border: 2px solid #00BFFF;
+    outline: none;
+}
+
+textarea {
+    height: 150px;
+    resize: vertical;
+}
+
+button {
+    display: block;
+    width: 160px;
+    padding: 15px;
+    border: none;
+    border-radius: 10px;
+    background-color: #00BFFF;
+    color: #0B0F1A;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-left: 40px;
+    transition: 0.5s;
+}
+
+button:hover {
+    background-color: #4B0082;
+    color: #F5F5F5;
+    transform: scale(1.05);
+}
+
+/* FOOTER */
+footer {
+    background-color: #111;
+    text-align: center;
+    padding: 25px;
+    color: #7A7A7A;
+    border-top: 2px solid #00BFFF;
+    margin-top: 40px;
+}
+
+footer p {
+    font-size: 14px;
+    margin-bottom: 5px;
+}
+
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>NOVA STUDIOS</h1>
+        <nav>
+            <a href="index.html">Inicio</a>
+            <a href="personajes.html">Personajes</a>
+            <a href="galeria.html">Galeria</a>
+            <a href="estreno.html">Estreno</a>
+            <a href="contacto.html">Contacto</a>
+        </nav>
+    </header>
+
+    <section class="banner">
+        <h1>Eclipse Final</h1>
+        <p>"El fin de la humanidad comienza en la oscuridad."</p>
+        <span>Estreno mundial — Octubre 2026</span>
+    </section>
+
+    <section class="seccion">
+        <h2>Sinopsis</h2>
+        <p>
+            En el año 2098, la Tierra enfrenta el colapso total de sus sistemas energeticos.
+            Un grupo de exploradores espaciales descubre una anomalia cerca de la luna Europa
+            capaz de cambiar el destino de la humanidad.
+        </p>
+        <br>
+        <p>
+            Sin embargo, una senal desconocida despierta una amenaza que ha permanecido oculta
+            durante millones de anos. Ahora, la supervivencia del planeta depende de una ultima mision.
+        </p>
+    </section>
+
+    <footer>
+        <p>2026 Nova Studios — Todos los derechos reservados</p>
+        <p>Eclipse Final — Estreno Octubre 2026</p>
+    </footer>
+
+</body>
+</html>
